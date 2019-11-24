@@ -1,1 +1,3 @@
 Welcome to the SCS_RPC wiki!
+
+> Pretty empty huh?...
