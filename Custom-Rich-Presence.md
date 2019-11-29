@@ -14,7 +14,7 @@ Unofficial Open-source Discord Rich Presence for ETS2 and ATS
   - [Modifying images](#Modifying-images)
   - [Adding new truck logos](#Adding-new-truck-logos)
   - [Getting the client id](#Getting-the-client-id)
-- [Step two](#Discord-developer-application) - config.conf
+- [Step two](#Discord-developer-application) - config.json
 
 
 # Discord developer application
