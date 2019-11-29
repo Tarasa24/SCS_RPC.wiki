@@ -1,3 +1,12 @@
+<center>
+<img align="left" src="https://cdn.discordapp.com/app-assets/529016610137309184/529052463643230211.png">
+<h1>SCS Discord Rich Presence</h1>
+Unofficial Open-source Discord Rich Presence for ETS2 and ATS
+</center>
+</br>
+
+---
+
 ## Table of contents
 
 - [Step one](#Discord-developer-application) - Discord developer application
@@ -7,9 +16,8 @@
   - [Getting the client id](#Getting-the-client-id)
 - [Step two](#Discord-developer-application) - config.conf
 
-___
 
-## Discord developer application
+# Discord developer application
 
 ### Creating the application
 
@@ -34,7 +42,7 @@ After you finish uploading all of your desired images, head to the **General Inf
 
 ___
 
-## config.json
+# config.json
 
 `config.json` Is a configuration file located in the root directory of your installation. Example of which is shown below and it should serve as a guide for how to fill in all your values.
 
