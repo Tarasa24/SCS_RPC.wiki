@@ -21,7 +21,7 @@ Unofficial Open-source Discord Rich Presence for ETS2 and ATS
 ___
 
 ## Donation
-While I want to keep core features of this piece of software always working for the base game as well as map DLSs, it involves me mapping and updating the cities database with every new map expansion. Which also requires me to buy those DLCs when they are brand new and of course undiscounted so I can update my dbs as soon as possible. This process can get quite pricey with the pace SCS is making new content (for which I am really grateful). Anyways to cut to the important part, it would be enormously appreciated if you were to consider donating (by buying me a ko-fi) so I can keep this project up-to-date and would have the incentive to keep working on this one. 
+While I want to keep core features of this piece of software always working for the base game as well as map DLCs, it involves me mapping and updating the cities database with every new map expansion. Which also requires me to buy those DLCs when they are brand new and of course undiscounted so I can update my dbs as soon as possible. This process can get quite pricey with the pace SCS is making new content (for which I am really grateful). Anyways to cut to the important part, it would be enormously appreciated if you were to consider donating (by buying me a ko-fi) so I can keep this project up-to-date and would have the incentive to keep working on this one. 
 
 [![ko-fi](https://www.ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/Q5Q215CZY)
 
